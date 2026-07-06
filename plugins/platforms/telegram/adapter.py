@@ -2346,9 +2346,9 @@ class TelegramAdapter(BasePlatformAdapter):
         if self.has_fatal_error:
             return
 
-        MAX_NETWORK_RETRIES = 10
-        BASE_DELAY = 5
-        MAX_DELAY = 60
+        MAX_NETWORK_RETRIES = 30
+        BASE_DELAY = 10
+        MAX_DELAY = 120
 
         self._polling_network_error_count += 1
         self._send_path_degraded = True
